@@ -15,15 +15,15 @@ sr-audio = { path = "../crates/sr-audio" }
 anyhow.workspace = true
 serde.workspace = true
 serde_json.workspace = true
-eframe = "=0.37.0"
+eframe = "=0.38.1"
 log = "0.4"
 fern = "0.7"
-jiff = { version = "0.2", default-features = false, features = ["std"] } # log timestamps (humantime is unmaintained, RUSTSEC-2026-0542)
+jiff = { version = "1.1", default-features = false, features = ["std"] } # log timestamps (humantime is unmaintained, RUSTSEC-2026-0542)
 env_filter = { version = "2", default-features = false }
-tray-icon = "0.26.1"
+tray-icon = "0.29.0"
 
 [target.'cfg(target_os = "macos")'.dependencies]
-window-vibrancy = "0.8.1"
+window-vibrancy = "0.9.0"
 objc2 = "0.6"
 objc2-foundation = { version = "0.3", default-features = false, features = ["std", "NSString", "NSURL", "NSGeometry"] }
 objc2-app-kit = { version = "0.3", default-features = false, features = ["std", "NSWorkspace", "NSAccessibility", "NSImage", "NSImageRep", "NSBitmapImageRep", "NSGraphicsContext", "NSColorSpace", "NSResponder", "NSView", "NSVisualEffectView", "objc2-quartz-core"] }
@@ -36,5 +36,5 @@ snapshots = []
 
 [dev-dependencies]
 proptest = "1"
-egui_kittest = { version = "=0.37.0", features = ["eframe", "wgpu", "snapshot"] }
+egui_kittest = { version = "=0.38.1", features = ["eframe", "wgpu", "snapshot"] }
 tempfile = "3"
